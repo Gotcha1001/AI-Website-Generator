@@ -43,13 +43,15 @@ export function AppSidebar() {
     <Sidebar>
       <SidebarHeader className="p-5">
         <div className="flex items-center gap-2 justify-center">
-          <Image
-            src={"/1.jpg"}
-            alt="Logo"
-            height={300}
-            width={300}
-            className="rounded-lg"
-          />
+          <Link href={"/"}>
+            <Image
+              src={"/1.jpg"}
+              alt="Logo"
+              height={300}
+              width={300}
+              className="rounded-lg"
+            />
+          </Link>
         </div>
         <Link href={"/workspace"} className="mt-5 w-full">
           <Button variant={"band"} className="w-full">
